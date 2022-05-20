@@ -9,16 +9,16 @@
 ```
 * 서버에 있는 유저를 우클릭하면 타임아웃을 할 수 있는 버튼이 있다.
 
-![timeout](https://github.com/chilyoon/timeout/blob/main/image/discord%20timeout.png)
+![timeout](https://github.com/chilyoon/Badwords_timeout_bot/blob/main/image/discord%20timeout.png)
 * 타임아웃 시간 설정 화면
 
-![duration](https://github.com/chilyoon/timeout/blob/main/image/timeout%20duration.png)
+![duration](https://github.com/chilyoon/Badwords_timeout_bot/blob/main/image/timeout%20duration.png)
 * 타임아웃이 적용된 화면
 
-![status1](https://github.com/chilyoon/timeout/blob/main/image/timeout%20status1.PNG)
-![status2](https://github.com/chilyoon/timeout/blob/main/image/timeout%20status2.PNG)
+![status1](https://github.com/chilyoon/Badwords_timeout_bot/blob/main/image/timeout%20status1.PNG)
+![status2](https://github.com/chilyoon/Badwords_timeout_bot/blob/main/image/timeout%20status2.PNG)
 ## 1.2 비속어 필터링 기능
-[word_decection.py](https://github.com/chilyoon/timeout/blob/main/word_detection.py)에서 실행되며
+[word_decection.py](https://github.com/chilyoon/Badwords_timeout_bot/blob/main/word_detection.py)에서 실행되며
 ```
 korean_one = ['ㄱ','ㄲ','ㄴ','ㄷ','ㄸ','ㄹ','ㅁ','ㅂ','ㅃ','ㅅ',
               'ㅆ','ㅇ','ㅈ','ㅉ','ㅊ','ㅋ','ㅌ','ㅍ','ㅎ']
@@ -28,7 +28,7 @@ korean_three = ['','ㄱ','ㄲ','ㄳ','ㄴ','ㄵ','ㄶ','ㄷ','ㄹ','ㄺ',
                 'ㄻ','ㄼ','ㄽ','ㄾ','ㄿ','ㅀ','ㅁ','ㅂ','ㅄ','ㅅ',
                 'ㅆ','ㅇ','ㅈ','ㅊ','ㅋ','ㅌ','ㅍ','ㅎ']
 ```
-[WDLD.txt](https://github.com/chilyoon/timeout/blob/main/WDLD.txt)에있는 비속어 리스트에 해당되는 비속어를 입력하게 되면 필터링에 걸쳐지게 된다.   
+[WDLD.txt](https://github.com/chilyoon/Badwords_timeout_bot/blob/main/WDLD.txt)에있는 비속어 리스트에 해당되는 비속어를 입력하게 되면 필터링에 걸쳐지게 된다.   
 입력 받은 문자들을 위와 같이 단어를 하나씩 분해하여 탐색하기 때문에 우회적인 단어 입력들도 탐지가 가능하다.
 * 우회적인 단어 입력 탐지 
   
@@ -44,7 +44,7 @@ korean_three = ['','ㄱ','ㄲ','ㄳ','ㄴ','ㄵ','ㄶ','ㄷ','ㄹ','ㄺ',
 
 ![token](https://github.com/chilyoon/timeout/blob/main/image/discord%20token.PNG)
 ## 2.3 실행하기
-* 2.1과 2.2 모두 생성 완료 후 [timeout.py](https://github.com/chilyoon/timeout/blob/main/timeout.py)를 실행하면 된다.
+* 2.1과 2.2 모두 생성 완료 후 [timeout.py](https://github.com/chilyoon/Badwords_timeout_bot/blob/main/timeout.py)를 실행하면 된다.
 
 # 3. 추가 설정 기능
 ## 3.1 타임아웃 시간 변경 방법
@@ -67,4 +67,4 @@ korean_three = ['','ㄱ','ㄲ','ㄳ','ㄴ','ㄵ','ㄶ','ㄷ','ㄹ','ㄺ',
  * [KoreanBadwordDetection](https://github.com/Seol7523/KoreanBadwordDetection)
 
 # 7. 라이센스
-[LICENCE](https://github.com/chilyoon/timeout/blob/main/MITLicense.txt)
+[MIT LICENCE](https://github.com/chilyoon/Badwords_timeout_bot/blob/main/MITLicense.txt)

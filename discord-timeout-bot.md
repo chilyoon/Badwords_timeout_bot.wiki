@@ -48,12 +48,28 @@ korean_three = ['','ㄱ','ㄲ','ㄳ','ㄴ','ㄵ','ㄶ','ㄷ','ㄹ','ㄺ',
 
 # 3. 추가 설정 기능
 ## 3.1 타임아웃 시간 변경 방법
-추후 추가 예정
+* **$duration** 만 입력하게 되면 현재 duration의 값을 알 수 있다.
+
+![duration default](https://user-images.githubusercontent.com/102271634/169523732-90812aab-8d63-42af-9c69-cc820aa53a78.png)
+* **$duration s** 에서 **s**에 원하는 시간 초를 입력하게되면 원하는 시간으로 변경 가능하다.
+
+![change duration](https://user-images.githubusercontent.com/102271634/169524556-7eb821b8-9121-451a-9673-b59a2f87a12f.png)
+
 ## 3.2 비속어 리스트 추가/제거 방법
-추후 추가 예정
+[Badwords.txt](https://github.com/chilyoon/Badwords_timeout_bot/blob/main/Badwords.txt)에 텍스트파일 내에 자세한 설명이 있으니 참조할 것.   
+초성 비속어를 입력할 땐 $를 반드시 앞에 붙혀야 하며 비속어는 우회되는 단어를 적을 필요없이 기본형만 파일내에 추가하여 저장하면 된다.
 
 # 4. 프로그램 실행 화면
-추후 추가 예정
+* 총 3번의 카운트가 있으며 3번 이상 탐지될 시 타임아웃을 적용한다.
+
+![count](https://user-images.githubusercontent.com/102271634/169525598-46310556-f1e2-4ed4-a173-db4f7ab1e6f4.png)
+* 3번 이상 탐지 후 타임아웃 적용 장면
+
+![timeout](https://user-images.githubusercontent.com/102271634/169525840-bb58ee22-339f-49a7-a54b-935dd08d4b08.png)
+* 타임아웃 해제 후 타임아웃 해제 출력 메시지
+
+![timeout remove](https://user-images.githubusercontent.com/102271634/169525897-a89b8130-0f41-40ac-8867-76a969f1df84.png)
+
 
 # 5. 주의할 점
 ```

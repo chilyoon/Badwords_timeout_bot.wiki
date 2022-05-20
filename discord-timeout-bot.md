@@ -56,7 +56,7 @@ korean_three = ['','ㄱ','ㄲ','ㄳ','ㄴ','ㄵ','ㄶ','ㄷ','ㄹ','ㄺ',
 ![change duration](https://user-images.githubusercontent.com/102271634/169524556-7eb821b8-9121-451a-9673-b59a2f87a12f.png)
 
 ## 3.2 비속어 리스트 추가/제거 방법
-[Badwords.txt](https://github.com/chilyoon/Badwords_timeout_bot/blob/main/Badwords.txt)에 텍스트파일 내에 자세한 설명이 있으니 참조할 것.   
+[Badwords.txt](https://github.com/chilyoon/Badwords_timeout_bot/blob/main/Badwords.txt)에 텍스트파일 내에 자세한 설명이 있으니 참고할 것.   
 초성 비속어를 입력할 땐 $를 반드시 앞에 붙혀야 하며 비속어는 우회되는 단어를 적을 필요없이 기본형만 파일내에 추가하여 저장하면 된다.
 
 # 4. 프로그램 실행 화면

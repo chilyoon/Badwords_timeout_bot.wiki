@@ -83,4 +83,4 @@ korean_three = ['','ㄱ','ㄲ','ㄳ','ㄴ','ㄵ','ㄶ','ㄷ','ㄹ','ㄺ',
  * [KoreanBadwordDetection](https://github.com/Seol7523/KoreanBadwordDetection)
 
 # 7. 라이센스
-[MIT LICENCE](https://github.com/chilyoon/Badwords_timeout_bot/blob/main/MITLicense.txt)
+[MIT LICENCE](https://github.com/chilyoon/Badwords_timeout_bot/blob/main/LICENSE)
